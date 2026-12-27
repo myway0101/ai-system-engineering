@@ -11,6 +11,8 @@
 | 3장 실습: 이미지 분류 모델의 학습과 파인튜닝 | [ch03_training_finetuning.ipynb](https://colab.research.google.com/github/myway0101/ai-system-engineering/blob/main/notebooks/ch03_training_finetuning.ipynb) | 필요 |
 | 4장 실습: 모델 평가와 설명 가능한 AI | [ch04_evaluation_xai.ipynb](https://colab.research.google.com/github/myway0101/ai-system-engineering/blob/main/notebooks/ch04_evaluation_xai.ipynb) | 없어도 됨 |
 | 5장 실습: 객체 검출 시스템 | [ch05_object_detection.ipynb](https://colab.research.google.com/github/myway0101/ai-system-engineering/blob/main/notebooks/ch05_object_detection.ipynb) | 없어도 됨 |
+| 6장 실습: 웹 데모와 예측 API 만들기 | [ch06_deployment.ipynb](https://colab.research.google.com/github/myway0101/ai-system-engineering/blob/main/notebooks/ch06_deployment.ipynb) | 없어도 됨 |
+| 7장 실습: 성능 저하를 알아채고 모델 고치기 | [ch07_model_update.ipynb](https://colab.research.google.com/github/myway0101/ai-system-engineering/blob/main/notebooks/ch07_model_update.ipynb) | 없어도 됨 |
 
 - `여기에 쓰세요` 표시가 있는 칸만 고쳐서 실행하면 됩니다.
 - 실습과 연습 문제의 답은 이 저장소에 없습니다.
