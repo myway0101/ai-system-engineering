@@ -1,13 +1,13 @@
 # AI 시스템 엔지니어링 — 실습 노트북
 
-『AI 시스템 엔지니어링』(신영학 지음)의 Colab 실습 노트북과 모델 파일입니다. 책은 집필 중이며, 노트북은 장이 완성될 때마다 추가됩니다.
+『AI 시스템 엔지니어링』(신영학 지음)의 Colab 실습 노트북과 모델 파일입니다. 1~11장의 노트북이 모두 있습니다.
 
 아래 링크를 누르면 Colab에서 바로 열립니다. 처음 열면 [파일] → [Drive에 사본 저장]을 먼저 하세요.
 
 | 노트북 | Colab | GPU |
 |---|---|---|
 | 1장 실습: 모델을 시스템으로 만들기 | [ch01_first_ai_system.ipynb](https://colab.research.google.com/github/myway0101/ai-system-engineering/blob/main/notebooks/ch01_first_ai_system.ipynb) | 권장 |
-| 2장 실습: 데이터 준비 | [ch02_data_preparation.ipynb](https://colab.research.google.com/github/myway0101/ai-system-engineering/blob/main/notebooks/ch02_data_preparation.ipynb) | 권장 |
+| 2장 실습: 데이터 준비 | [ch02_data_preparation.ipynb](https://colab.research.google.com/github/myway0101/ai-system-engineering/blob/main/notebooks/ch02_data_preparation.ipynb) | 없어도 됨 |
 | 3장 실습: 이미지 분류 모델의 학습과 파인튜닝 | [ch03_training_finetuning.ipynb](https://colab.research.google.com/github/myway0101/ai-system-engineering/blob/main/notebooks/ch03_training_finetuning.ipynb) | 필요 |
 | 4장 실습: 모델 평가와 설명 가능한 AI | [ch04_evaluation_xai.ipynb](https://colab.research.google.com/github/myway0101/ai-system-engineering/blob/main/notebooks/ch04_evaluation_xai.ipynb) | 없어도 됨 |
 | 5장 실습: 객체 검출 시스템 | [ch05_object_detection.ipynb](https://colab.research.google.com/github/myway0101/ai-system-engineering/blob/main/notebooks/ch05_object_detection.ipynb) | 없어도 됨 |
@@ -19,7 +19,12 @@
 | 11장 실습: 재배 도우미를 평가하고 안전하게 운영하기 | [ch11_evaluation_operation.ipynb](https://colab.research.google.com/github/myway0101/ai-system-engineering/blob/main/notebooks/ch11_evaluation_operation.ipynb) | 권장 |
 
 - `여기에 쓰세요` 표시가 있는 칸만 고쳐서 실행하면 됩니다.
-- 실습과 연습 문제의 답은 이 저장소에 없습니다.
+- 8~11장은 막히면 셀 바로 아래의 '막히면 열어 보기'를 눌러 힌트를 봅니다.
+- 실습과 연습 문제의 풀이는 이 저장소에 없습니다.
+
+## 이용 조건
+
+파일마다 이용 조건이 다릅니다. 아래 각 표에 적은 조건을 따릅니다.
 
 ## 모델 파일
 
